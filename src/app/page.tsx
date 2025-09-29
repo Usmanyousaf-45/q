@@ -1,30 +1,36 @@
-import SectionTitle from "../components/SectionTitle"
-import ProjectCard from "../components/ProjectCard"
-
-export default function Projects() {
+const Hero = () => {
   return (
-    <section className="min-h-screen bg-gradient-to-br from-yellow-400 via-blackish-900 to-purple-600 px-10 py-20 text-white">
-      <SectionTitle title="My Projects" />
-      <div className="grid gap-10 mt-16 sm:grid-cols-2 lg:grid-cols-3">
-        <ProjectCard
-          title="Portfolio Website"
-          description="A modern colourful portfolio made with Next.js, TypeScript & Tailwind."
-          image="/portfolio.jpg"
-          link="https://vercel.com/usman-yousafs-projects-9dcd356b/portfoliowebsite/3gYN23VwbizZZJVUFujjn1F2jHJq"
-        />
-        <ProjectCard
-          title="E-commerce Store"
-          description="A stylish e-commerce website with colourful gradients and smooth UI."
-          image="/e-commerece.jpg"
-          link="https://vercel.com/usman-yousafs-projects-9dcd356b/e-commerece/DwCr6YGxLc29kGeJgZWjcFSRtTf6"
-        />
-        <ProjectCard
-          title="AI App"
-          description="An experimental AI-powered application for businesses."
-          image="/ai-app.jpg"
-          link="https://vercel.com/usman-yousafs-projects-9dcd356b/ai-app/6rQgYz3284sr1YrzNk1AFEnNnJBC"
-        />
+    <section className="relative flex flex-col items-center justify-center text-center min-h-[90vh] px-6 overflow-hidden">
+      {/* Background Gradient */}
+      <div className="absolute inset-0 bg-gradient-to-br from-purple-400 via-green-300 to-yellow-300 animate-gradient-x"></div>
+
+      {/* Floating Blobs */}
+      <div className="absolute -top-20 -left-20 w-96 h-96 bg-purple-400 rounded-full mix-blend-multiply filter blur-3xl opacity-40 animate-pulse"></div>
+      <div className="absolute -bottom-24 -right-20 w-96 h-96 bg-red-400 rounded-full mix-blend-multiply filter blur-3xl opacity-40 animate-pulse"></div>
+      <div className="absolute top-1/3 right-1/3 w-72 h-72 bg-blue-300 rounded-full mix-blend-multiply filter blur-3xl opacity-30 animate-pulse"></div>
+
+      {/* Content */}
+      <div className="relative z-10">
+        <h1 className="text-6xl md:text-7xl font-extrabold bg-clip-text text-transparent bg-gradient-to-r from-yellow-300 via-pink-400 to-purple-600 drop-shadow-xl animate-fade-in">
+          Hi, I’m Usman Yousaf
+        </h1>
+
+        <p className="mt-6 max-w-2xl mx-auto text-lg md:text-xl text-white/90 leading-relaxed animate-fade-in delay-200">
+          Businessman | Developer | AI Enthusiast  
+          I craft modern, colourful and impactful digital experiences 🚀
+        </p>
+
+        <div className="mt-8 flex justify-center gap-4 animate-fade-in delay-500">
+          <button className="px-8 py-4 bg-gradient-to-r from-yellow-400 via-pink-500 to-purple-600 text-white font-semibold rounded-2xl shadow-xl hover:scale-110 hover:shadow-2xl transition">
+            Explore My Work
+          </button>
+          <button className="px-8 py-4 bg-white/20 backdrop-blur-md border border-white/30 text-white font-semibold rounded-2xl shadow-lg hover:scale-105 transition">
+            Contact Me
+          </button>
+        </div>
       </div>
     </section>
   )
 }
+
+export default Hero
